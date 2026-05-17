@@ -1,36 +1,14 @@
-import Database from 'better-sqlite3';
-import { drizzle } from 'drizzle-orm/better-sqlite3';
+import { drizzle } from 'drizzle-orm/mysql2';
+import mysql from 'mysql2/promise';
 import * as schema from './schema';
-import path from 'path';
 
-// Using a file-based SQLite database
-const sqlite = new Database(path.join(process.cwd(), 'sqlite.db'));
+const databaseUrl = process.env.DATABASE_URL;
 
-// Create tables if they don't exist
-sqlite.exec(`
-  CREATE TABLE IF NOT EXISTS orders (
-    id TEXT PRIMARY KEY,
-    amount REAL NOT NULL,
-    status TEXT NOT NULL DEFAULT 'UNPAID',
-    customer_name TEXT NOT NULL,
-    customer_email TEXT NOT NULL,
-    customer_phone TEXT,
-    qr_code_url TEXT,
-    created_at INTEGER NOT NULL,
-    expires_at INTEGER NOT NULL,
-    paid_at INTEGER
-  );
+if (!databaseUrl && process.env.NODE_ENV === 'production') {
+  console.warn('WARNING: DATABASE_URL is not set. Database connections will fail.');
+}
 
-  CREATE TABLE IF NOT EXISTS order_items (
-    id TEXT PRIMARY KEY,
-    order_id TEXT NOT NULL,
-    product_id TEXT NOT NULL,
-    name TEXT NOT NULL,
-    price REAL NOT NULL,
-    quantity INTEGER NOT NULL,
-    image_url TEXT,
-    FOREIGN KEY(order_id) REFERENCES orders(id)
-  );
-`);
+// Create the connection pool
+const poolConnection = mysql.createPool(databaseUrl || 'mysql://root:password@localhost:3306/neoacc');
 
-export const db = drizzle(sqlite, { schema });
+export const db = drizzle(poolConnection, { schema, mode: 'default' });

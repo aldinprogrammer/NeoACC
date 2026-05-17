@@ -1,0 +1,41 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: neoacc-app
+    restart: always
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_ENV=production
+      - GEMINI_API_KEY=${GEMINI_API_KEY}
+      - APP_URL=${APP_URL}
+      - DATABASE_URL=mysql://neo_user:neo_password@db:3306/neoacc
+      - KLIKQRIS_API_KEY=${KLIKQRIS_API_KEY}
+      - KLIKQRIS_MERCHANT_ID=${KLIKQRIS_MERCHANT_ID}
+      - KLIKQRIS_IS_SANDBOX=${KLIKQRIS_IS_SANDBOX}
+    depends_on:
+      - db
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"
+
+  db:
+    image: mysql:8.0
+    container_name: neoacc-db
+    restart: always
+    environment:
+      MYSQL_DATABASE: neoacc
+      MYSQL_USER: neo_user
+      MYSQL_PASSWORD: neo_password
+      MYSQL_ROOT_PASSWORD: root_password
+    ports:
+      - "3306:3306"
+    volumes:
+      - mysql_data:/var/lib/mysql
+
+volumes:
+  mysql_data:
