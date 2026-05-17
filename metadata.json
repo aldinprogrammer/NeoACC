@@ -1,0 +1,8 @@
+{
+  "name": "NeoAcc Store",
+  "description": "Toko online akun premium terlengkap: Canva, CapCut, Spotify, dan lainnya. Harga murah, proses instan, dan bergaransi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
