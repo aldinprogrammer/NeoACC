@@ -27,6 +27,11 @@ export const metadata: Metadata = {
   },
   description: 'Beli produk digital berkualitas, template desain, dan aset kreatif dengan harga terjangkau. Pembayaran instan via QRIS tanpa perlu login.',
   keywords: ['produk digital', 'template desain', 'aset desain', 'buku digital', 'kursus online'],
+  icons: {
+    icon: '/icon.png',
+    shortcut: '/icon.png',
+    apple: '/icon.png',
+  },
   robots: { index: true, follow: true },
 };
 
