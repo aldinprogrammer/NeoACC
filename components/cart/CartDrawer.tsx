@@ -78,13 +78,10 @@ export function CartDrawer() {
 
         {items.length > 0 && (
           <div className="border-t border-gray-200 px-4 py-6 sm:px-6 bg-gray-50">
-            <div className="flex justify-between text-base font-medium text-gray-900 mb-4">
-              <p>Subtotal</p>
+            <div className="flex justify-between text-base font-medium text-gray-900 mb-6">
+              <p>Total</p>
               <p>{formatRupiah(getTotalPrice())}</p>
             </div>
-            <p className="mt-0.5 text-sm text-gray-500 mb-6">
-              Biaya admin QRIS akan dihitung saat checkout.
-            </p>
             <div className="mt-6">
               <Button 
                 className="w-full" 

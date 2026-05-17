@@ -9,9 +9,9 @@ export function OrderSummary() {
   const getTotalPrice = useCartStore(state => state.getTotalPrice);
   
   const subtotal = getTotalPrice();
-  // Biaya layanan/admin QRIS (contoh: Rp 1.000 atau percentage)
-  const appFee = 1000; 
-  const total = subtotal + appFee;
+  // Biaya layanan/admin QRIS dihapus (0)
+  const appFee = 0; 
+  const total = subtotal;
 
   if (items.length === 0) return null;
 
@@ -45,16 +45,6 @@ export function OrderSummary() {
       </div>
 
       <div className="space-y-4 border-t border-gray-200 pt-6">
-        <div className="flex items-center justify-between">
-          <p className="text-sm text-gray-600">Subtotal</p>
-          <p className="text-sm font-medium text-gray-900">{formatRupiah(subtotal)}</p>
-        </div>
-        <div className="flex items-center justify-between">
-          <p className="text-sm text-gray-600 flex items-center">
-            Biaya Layanan
-          </p>
-          <p className="text-sm font-medium text-gray-900">{formatRupiah(appFee)}</p>
-        </div>
         <div className="flex items-center justify-between border-t border-gray-200 pt-4">
           <p className="text-base font-bold text-gray-900">Total Pembayaran</p>
           <p className="text-xl font-bold text-peach">{formatRupiah(total)}</p>

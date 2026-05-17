@@ -175,7 +175,7 @@ export default function OrderDetailPage({ params }: { params: Promise<{ orderId:
                    <div className="flex-1 min-w-0">
                       <p className="text-sm font-medium text-gray-900 mb-1">{item.name}</p>
                       <p className="text-sm text-gray-500 mb-2">Qty: {item.quantity}</p>
-                      {isPaid && item.sku !== 'FEE-1' && (
+                      {isPaid && (
                         <a 
                           href={`https://wa.me/6281334700902?text=${encodeURIComponent(`Halo saya mau ambil produk ${item.name} dengan order id ${order.id}`)}`} 
                           className="inline-flex items-center text-xs font-medium text-peach hover:text-peach-hover"

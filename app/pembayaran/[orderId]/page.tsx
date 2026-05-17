@@ -176,11 +176,10 @@ export default function PaymentPage({ params }: { params: Promise<{ orderId: str
             )}
 
             <div className="border-t border-b border-gray-100 py-4 mb-6">
-              <div className="flex justify-between items-end mb-1">
+              <div className="flex justify-between items-center">
                 <p className="text-gray-600">Total Pembayaran</p>
                 <p className="text-2xl font-bold text-gray-900">{formatRupiah(paymentData.amount)}</p>
               </div>
-              <p className="text-xs text-gray-500 text-right">Termasuk fee QRIS</p>
             </div>
 
             <div className="bg-blue-50 text-blue-800 text-sm p-4 rounded-xl flex items-start mb-6">
