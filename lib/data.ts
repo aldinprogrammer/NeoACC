@@ -237,6 +237,27 @@ export const dummyProducts: Product[] = [
       "Advanced Data Analysis",
       "Full Garansi 1 Bulan"
     ]
+  },
+  {
+    id: "prod_13",
+    slug: "gemini-pro-5-bulan-full-garansi",
+    name: "Gemini Pro 5 Bulan - Full Garansi",
+    description: "Akses Google Gemini Advanced (Pro) selama 5 bulan penuh. Nikmati model AI paling canggih dari Google dengan integrasi Workspace dan kapasitas penyimpanan ekstra.",
+    price: 89000,
+    originalPrice: 450000,
+    image: "https://ik.imagekit.io/wubvxpnei/gemini_pro_5_bulan.png",
+    category: "ai-tools",
+    rating: 5.0,
+    reviewsCount: 12,
+    features: [
+      "Akses Gemini Advanced",
+      "Model 3.1 Pro",
+      "Unlimited Nano Banana Pro",
+      "Penyimpanan Google One 2TB",
+      "Integrasi Docs, Slides, Gmail",
+      "Full Garansi 5 Bulan",
+      "Proses Instan"
+    ]
   }
 ];
 
