@@ -1,3 +1,15 @@
+export interface ProductVariant {
+  id: string;
+  name: string;
+  price: number;
+  details?: string;
+}
+
+export interface ProductVariantGroup {
+  name: string;
+  variants: ProductVariant[];
+}
+
 export interface Product {
   id: string;
   slug: string;
@@ -12,6 +24,7 @@ export interface Product {
   reviewsCount: number;
   features: string[];
   isBestSeller?: boolean;
+  variantGroups?: ProductVariantGroup[];
 }
 
 export interface CartItem {

@@ -1,6 +1,6 @@
 'use client';
 
-import { Palette, Music, GraduationCap, Cpu, Zap, Star } from 'lucide-react';
+import { Palette, Music, GraduationCap, Cpu, Zap, Star, Wifi } from 'lucide-react';
 import Link from 'next/link';
 import { motion } from 'motion/react';
 
@@ -9,6 +9,7 @@ const categories = [
   { name: 'Musik Premium', icon: Music, slug: 'musik', bgColor: 'bg-pink-100', textColor: 'text-pink-600' },
   { name: 'Edukasi Pro', icon: GraduationCap, slug: 'edukasi', bgColor: 'bg-amber-100', textColor: 'text-amber-600' },
   { name: 'AI Tools', icon: Cpu, slug: 'ai-tools', bgColor: 'bg-cyan-100', textColor: 'text-cyan-600' },
+  { name: 'Paket Data', icon: Wifi, slug: 'paket-data', bgColor: 'bg-green-100', textColor: 'text-green-600' },
   { name: 'Paling Laris', icon: Star, slug: 'best-seller', bgColor: 'bg-orange-100', textColor: 'text-orange-600' },
   { name: 'Promo Kilat', icon: Zap, slug: 'promo', bgColor: 'bg-rose-100', textColor: 'text-rose-600' },
 ];
