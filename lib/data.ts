@@ -9,7 +9,7 @@ export const dummyProducts: Product[] = [
     price: 20000,
     originalPrice: 35000,
     image: "https://ik.imagekit.io/wubvxpnei/capcut_1.png",
-    category: "desain",
+    category: "editing",
     rating: 4.9,
     reviewsCount: 156,
     isBestSeller: true,
@@ -30,7 +30,7 @@ export const dummyProducts: Product[] = [
     price: 15000,
     originalPrice: 25000,
     image: "https://ik.imagekit.io/wubvxpnei/canva_head_1_bulan.png",
-    category: "desain",
+    category: "editing",
     rating: 4.8,
     reviewsCount: 92,
     features: [
@@ -50,7 +50,7 @@ export const dummyProducts: Product[] = [
     price: 10000,
     originalPrice: 20000,
     image: "https://ik.imagekit.io/wubvxpnei/Canva_Pro_1_tahun.png",
-    category: "desain",
+    category: "editing",
     rating: 4.9,
     reviewsCount: 312,
     isBestSeller: true,
@@ -71,7 +71,7 @@ export const dummyProducts: Product[] = [
     price: 20000,
     originalPrice: 120000,
     image: "https://ik.imagekit.io/wubvxpnei/Canva_Pro_1_tahun.png",
-    category: "desain",
+    category: "editing",
     rating: 5.0,
     reviewsCount: 245,
     features: [
@@ -91,7 +91,7 @@ export const dummyProducts: Product[] = [
     price: 10000,
     originalPrice: 15000,
     image: "https://ik.imagekit.io/wubvxpnei/canva_designer_1_bulan.png",
-    category: "desain",
+    category: "editing",
     rating: 4.7,
     reviewsCount: 42,
     features: [
@@ -110,7 +110,7 @@ export const dummyProducts: Product[] = [
     price: 30000,
     originalPrice: 150000,
     image: "https://ik.imagekit.io/wubvxpnei/canva_designer_1_tahun.png",
-    category: "desain",
+    category: "editing",
     rating: 4.9,
     reviewsCount: 68,
     features: [
@@ -460,6 +460,393 @@ export const dummyProducts: Product[] = [
           { id: "xl-new-flex-34gb-28hari", name: "(NEW-Flex) 34GB 28 Hari", price: 76769, details: "Details:\n- Dapat digunakan untuk semua nomor XL Prabayar/Prepaid.\n- Pastikan tidak ada paket FLEX jenis lainnya yang aktif agar aman.\n- Kuota yang akan didapat:\nKuota Utama 24 Jam (Nasional)\n- Tidak ada bonus redeem.\n- Masa aktif sesuai pilihan" }
         ]
       }
+    ]
+  },
+  {
+    id: "prod_15",
+    slug: "alight-motion-private-1-tahun",
+    name: "ALIGHT MOTION Private 1 Tahun",
+    description: "Aplikasi edit video dan animasi terbaik. \n\nCatatan :\n> Support Ios & Android \n> Garansi 6 Bulan. \n> Akun dari Admin.",
+    price: 7000,
+    originalPrice: 120000,
+    image: "https://ik.imagekit.io/wubvxpnei/alight-motion.png",
+    category: "editing",
+    rating: 4.9,
+    reviewsCount: 231,
+    isBestSeller: true,
+    features: [
+      "Support Ios & Android",
+      "Garansi 6 Bulan",
+      "Akun dari Admin",
+      "Tanpa Watermark",
+      "Fitur Pro Terbuka"
+    ]
+  },
+  {
+    id: "prod_16",
+    slug: "apple-music-premium-30-hari",
+    name: "Apple Music Premium 30 Hari",
+    description: "Nikmati jutaan lagu tanpa batas, bebas iklan, dan bisa didengarkan tanpa kuota internet dengan Apple Music Premium.",
+    price: 9000,
+    originalPrice: 49000,
+    image: "https://ik.imagekit.io/wubvxpnei/apple_music.png",
+    category: "musik",
+    rating: 4.8,
+    reviewsCount: 145,
+    isBestSeller: true,
+    features: [
+      "Jutaan Lagu",
+      "Bebas Iklan",
+      "Offline Mode",
+      "Audio Spasial",
+      "Full Garansi (S&K Berlaku)"
+    ],
+    variantGroups: [
+      {
+        name: "Tipe Paket",
+        variants: [
+          { id: "apple-music-plan", name: "Family Plan", price: 9000, details: "Family Plan: Email Buyer" },
+          { id: "apple-music-head", name: "Family Head", price: 13000, details: "Family Head: Email Seller" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "prod_17",
+    slug: "crunchyroll",
+    name: "Crunchyroll",
+    description: "Nikmati ribuan episode anime terbaru dan terlengkap dengan subtitle Indonesia.",
+    price: 12000,
+    originalPrice: 39000,
+    image: "https://ik.imagekit.io/wubvxpnei/crunchyroll.png",
+    category: "film",
+    rating: 4.8,
+    reviewsCount: 120,
+    features: [
+      "Anime Terlengkap",
+      "Tanpa Iklan",
+      "Full HD 1080p",
+      "Update Cepat"
+    ],
+    variantGroups: [
+      {
+        name: "Pilihan",
+        variants: [
+          { id: "crunchyroll-sharing-1b", name: "Sharing 1B", price: 12000 },
+          { id: "crunchyroll-private-1b", name: "Private 1B", price: 18000 }
+        ]
+      }
+    ]
+  },
+  {
+    id: "prod_18",
+    slug: "disney-1b-sharing",
+    name: "Disney 1B Sharing",
+    description: "Tonton film dan series dari Disney, Pixar, Marvel, Star Wars, dan National Geographic.",
+    price: 25000,
+    originalPrice: 39000,
+    image: "https://ik.imagekit.io/wubvxpnei/disney.png",
+    category: "film",
+    rating: 4.9,
+    reviewsCount: 310,
+    features: [
+      "Kualitas HD",
+      "Film Marvel & Pixar",
+      "Full Garansi"
+    ]
+  },
+  {
+    id: "prod_19",
+    slug: "netflix-semi-private-1-bulan",
+    name: "Netflix Semi Private 1 Bulan",
+    description: "Apa yang didapatkan? Akun Strong",
+    price: 32000,
+    originalPrice: 54000,
+    image: "https://ik.imagekit.io/wubvxpnei/netflix.png",
+    category: "film",
+    rating: 4.9,
+    reviewsCount: 840,
+    features: [
+      "Akun Strong",
+      "Kualitas Premium",
+      "Full Garansi"
+    ]
+  },
+  {
+    id: "prod_20",
+    slug: "bstation",
+    name: "BSTATION",
+    description: "Nonton anime, komik, dan video kreatif kesukaan Anda.\nNote: Akun SHARING, jika terkena limit maklumi, opsi ketika limit bsa download terlebih dahulu, Full Garansi S&K",
+    price: 8000,
+    originalPrice: 25000,
+    image: "https://ik.imagekit.io/wubvxpnei/bstation.png?updatedAt=1779358220221",
+    category: "film",
+    rating: 4.7,
+    reviewsCount: 95,
+    features: [
+      "Anime Terbaru",
+      "Subtitle Indonesia",
+      "Full Garansi S&K"
+    ],
+    variantGroups: [
+      {
+        name: "Pilihan",
+        variants: [
+          { id: "bstation-sharing-1b", name: "Sharing 1 Bln", price: 8000 },
+          { id: "bstation-sharing-1t", name: "Sharing 1Thn", price: 15000 },
+          { id: "bstation-private-1b", name: "Private 1 Bln", price: 33000 }
+        ]
+      }
+    ]
+  },
+  {
+    id: "prod_21",
+    slug: "hbo-max",
+    name: "HBO MAX",
+    description: "Streaming film blockbuster, series original HBO, dan masih banyak lagi.",
+    price: 18000,
+    originalPrice: 65000,
+    image: "https://ik.imagekit.io/wubvxpnei/hbo_max.png?updatedAt=1779358221172",
+    category: "film",
+    rating: 4.8,
+    reviewsCount: 110,
+    features: [
+      "HBO Originals",
+      "Film Blockbuster",
+      "Kualitas HD"
+    ],
+    variantGroups: [
+      {
+        name: "Pilihan",
+        variants: [
+          { id: "hbo-shared-std", name: "Shared Standard 1 Bln", price: 18000, details: "5 (USER) tidak bisa login tv" },
+          { id: "hbo-private-ult", name: "Private Ultimate 1 Bln", price: 65000, details: "(1 User) bisa login tv" }
+        ]
+      }
+    ]
+  },
+  {
+    id: "prod_22",
+    slug: "rcti-plus",
+    name: "RCTI Plus",
+    description: "Akses tayangan live streaming, sinetron, dan program pilihan lainnya.",
+    price: 26000,
+    originalPrice: 45000,
+    image: "https://ik.imagekit.io/wubvxpnei/rctiplus.png?updatedAt=1779358221391",
+    category: "film",
+    rating: 4.6,
+    reviewsCount: 85,
+    features: [
+      "Siaran TV Nasional",
+      "Private 1 Bulan",
+      "Full Garansi"
+    ]
+  },
+  {
+    id: "prod_23",
+    slug: "vidio",
+    name: "Vidio",
+    description: "Nonton sepak bola, film, dan series TV terlengkap.",
+    price: 8000,
+    originalPrice: 20000,
+    image: "https://ik.imagekit.io/wubvxpnei/vidio.png?updatedAt=1779358221804",
+    category: "film",
+    rating: 4.9,
+    reviewsCount: 650,
+    isBestSeller: true,
+    features: [
+      "Live Sports",
+      "Series TV",
+      "Kualitas Premium"
+    ],
+    variantGroups: [
+      {
+        name: "Pilihan",
+        variants: [
+          { id: "vidio-plat-tv-1t-gar1b", name: "PLATINUM ONLY TV - private 1 Tahun gar1b", price: 8000 },
+          { id: "vidio-plat-tv-1t-gar6b", name: "PLATINUM ONLY TV - private 1 Tahun gar6b", price: 17000 },
+          { id: "vidio-plat-mob-share-1b", name: "PLATINUM Mobile only - Sharing 2user 1 bulan", price: 19000 },
+          { id: "vidio-plat-mob-priv-7d", name: "PLATINUM Mobile only - Private 7 Day", price: 20000 },
+          { id: "vidio-plat-mob-priv-1b", name: "PLATINUM Mobile only - Private 1 Bulan", price: 27000 },
+          { id: "vidio-plat-alldev-share-1b", name: "PLATINUM ALL DEVICE - Sharing 2user 1 bulan", price: 25000 },
+          { id: "vidio-plat-alldev-priv-1b", name: "PLATINUM ALL DEVICE - Private 1 Bulan", price: 31000 },
+          { id: "vidio-plat-ext-mob-priv-1b", name: "PLATINUM EXTRA 1 Bulan - PRIVATE MOBILE", price: 52000 },
+          { id: "vidio-plat-ext-alldev-priv-1b", name: "PLATINUM EXTRA 1 Bulan - PRIVATE ALLDEV", price: 75000 },
+          { id: "vidio-ult-mob-priv-1b", name: "ULTIMATE 1 Bulan - PRIVATE MOBILE", price: 95000 },
+          { id: "vidio-ult-alldev-priv-1b", name: "ULTIMATE 1 Bulan - PRIVATE ALLDEV", price: 163000 }
+        ]
+      }
+    ]
+  },
+  {
+    id: "prod_24",
+    slug: "prime-video",
+    name: "Prime Video",
+    description: "Amazon Originals eksklusif, serta film dan serial TV populer.\n\nNOTE :\n* FULL GARANSI JIKA IKUTI SNK\n* PRIVATE BISA CREATE 5 PROFIL\n* ONLY ACC SELLER",
+    price: 11000,
+    originalPrice: 45000,
+    image: "https://ik.imagekit.io/wubvxpnei/primevideo.png?updatedAt=1779358222231",
+    category: "film",
+    rating: 4.8,
+    reviewsCount: 215,
+    features: [
+      "Amazon Originals",
+      "Kualitas Premium",
+      "Bisa Create 5 Profil (Private)",
+      "Only Acc Seller"
+    ],
+    variantGroups: [
+      {
+        name: "Durasi",
+        variants: [
+          { id: "prime-share-1b", name: "SHARING 1 Bulan", price: 11000 },
+          { id: "prime-priv-1b", name: "PRIVATE 1 Bulan", price: 16000 }
+        ]
+      }
+    ]
+  },
+  {
+    id: "prod_25",
+    slug: "meitu-vip-private",
+    name: "MEITU VIP PRIVATE",
+    description: "Edit foto memukau dengan Meitu VIP.\n\nNOTE :\n• _Akun Seller_\n• _Full Garansi_\n• _Sharing Max 3 Dev_\n• _Tanyakan Stok Sebelum TF_",
+    price: 8000,
+    originalPrice: 20000,
+    image: "https://ik.imagekit.io/wubvxpnei/meitu.png?updatedAt=1779358222323",
+    category: "film",
+    rating: 4.7,
+    reviewsCount: 78,
+    features: [
+      "Filter Premium",
+      "Tanpa Iklan",
+      "Akun Seller",
+      "Full Garansi"
+    ],
+    variantGroups: [
+      {
+        name: "Durasi",
+        variants: [
+          { id: "meitu-7d", name: "7 Hari", price: 8000 },
+          { id: "meitu-22d", name: "22 Hari", price: 16000 }
+        ]
+      }
+    ]
+  },
+  {
+    id: "prod_26",
+    slug: "viu-private-anti-limit",
+    name: "VIU PRIVATE ANTI LIMIT",
+    description: "Streaming drama korea terbaru dan film Asia favorit Anda.\n\nNote :\n- Akun Seller\n- Login Max 2 Device\n- 6 bulan, 1 tahun, dan lifetime garansi 2 bulan\n- Tanyakan stok terlebih dahulu",
+    price: 4000,
+    originalPrice: 30000,
+    image: "https://ik.imagekit.io/wubvxpnei/viu.png?updatedAt=1779358222280",
+    category: "film",
+    rating: 4.9,
+    reviewsCount: 420,
+    features: [
+      "K-Drama Terbaru",
+      "Bebas Iklan",
+      "Anti Limit",
+      "Login Max 2 Device"
+    ],
+    variantGroups: [
+      {
+        name: "Durasi",
+        variants: [
+          { id: "viu-1b", name: "1 Bulan", price: 4000 },
+          { id: "viu-3b", name: "3 Bulan", price: 5000 },
+          { id: "viu-6b", name: "6 Bulan", price: 7000 },
+          { id: "viu-1t", name: "1 Tahun", price: 8000 },
+          { id: "viu-lt", name: "LIFE TIME", price: 13000 }
+        ]
+      }
+    ]
+  },
+  {
+    id: "prod_27",
+    slug: "we-tv",
+    name: "WE TV",
+    description: "Tonton film dan TV series Asia terbaik.",
+    price: 12000,
+    originalPrice: 35000,
+    image: "https://ik.imagekit.io/wubvxpnei/wetv.png?updatedAt=1779358223666",
+    category: "film",
+    rating: 4.8,
+    reviewsCount: 165,
+    features: [
+      "Series Asia",
+      "Kualitas Premium",
+      "Sub Indo Cepat"
+    ],
+    variantGroups: [
+      {
+        name: "Durasi",
+        variants: [
+          { id: "we-share-1b", name: "SHARING 1 bln", price: 12000 },
+          { id: "we-share-3b", name: "SHARING 3 bln", price: 18000 },
+          { id: "we-priv-1b", name: "PRIVATE 1 bln email seller", price: 36000 }
+        ]
+      }
+    ]
+  },
+  {
+    id: "prod_28",
+    slug: "youku",
+    name: "YOUKU",
+    description: "Drama dan Variety Show terlengkap.\n\nPilihan: Sharing",
+    price: 10000,
+    originalPrice: 25000,
+    image: "https://ik.imagekit.io/wubvxpnei/youku.png?updatedAt=1779358224206",
+    category: "film",
+    rating: 4.6,
+    reviewsCount: 90,
+    features: [
+      "Variety Show",
+      "Kualitas HD"
+    ],
+    variantGroups: [
+      {
+        name: "Sharing",
+        variants: [
+          { id: "youku-1b", name: "1 Bulan", price: 10000 },
+          { id: "youku-3b", name: "3 Bulan", price: 14000 },
+          { id: "youku-1t", name: "1 Tahun", price: 18000 }
+        ]
+      }
+    ]
+  },
+  {
+    id: "prod_29",
+    slug: "wink-private-7-hari",
+    name: "WINK Private 7 hari",
+    description: "Aplikasi video editor terbaik untuk beautifikasi.",
+    price: 11000,
+    originalPrice: 30000,
+    image: "https://ik.imagekit.io/wubvxpnei/wink.png?updatedAt=1779358223683",
+    category: "editing",
+    rating: 4.7,
+    reviewsCount: 54,
+    features: [
+      "Fitur Premium Bebas Akses",
+      "Private 7 Hari"
+    ]
+  },
+  {
+    id: "prod_30",
+    slug: "youtube-premium-1-bulan",
+    name: "Youtube Premium 1 bulan",
+    description: "Nikmati YouTube tanpa iklan layar penuh.",
+    price: 5000,
+    originalPrice: 59000,
+    image: "https://ik.imagekit.io/wubvxpnei/youtube.png?updatedAt=1779358224060",
+    category: "film",
+    rating: 4.9,
+    reviewsCount: 1540,
+    isBestSeller: true,
+    features: [
+      "Tanpa Iklan",
+      "Putar di Latar Belakang",
+      "YouTube Music Premium"
     ]
   }
 ];

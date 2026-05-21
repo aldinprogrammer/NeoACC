@@ -12,7 +12,8 @@ import {
   FileText,
   ShieldCheck,
   Zap,
-  RotateCcw
+  RotateCcw,
+  Film
 } from 'lucide-react';
 
 export function Footer() {
@@ -33,8 +34,8 @@ export function Footer() {
             <h3 className="font-bold text-lg mb-6 text-white uppercase tracking-wider text-xs">Kategori</h3>
             <ul className="space-y-4 text-sm text-gray-400">
               <li>
-                <Link href="/produk?kat=desain" className="hover:text-peach transition-colors flex items-center gap-2">
-                  <Palette className="w-4 h-4" /> Desain Grafis
+                <Link href="/produk?kat=editing" className="hover:text-peach transition-colors flex items-center gap-2">
+                  <Palette className="w-4 h-4" /> Editing
                 </Link>
               </li>
               <li>
@@ -50,6 +51,11 @@ export function Footer() {
               <li>
                 <Link href="/produk?kat=ai-tools" className="hover:text-peach transition-colors flex items-center gap-2">
                   <Cpu className="w-4 h-4" /> AI Tools
+                </Link>
+              </li>
+              <li>
+                <Link href="/produk?kat=film" className="hover:text-peach transition-colors flex items-center gap-2">
+                  <Film className="w-4 h-4" /> Film Premium
                 </Link>
               </li>
             </ul>

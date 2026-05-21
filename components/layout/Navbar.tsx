@@ -51,9 +51,6 @@ export function Navbar() {
 
           {/* Action Icons */}
           <div className="flex items-center space-x-4">
-            <button className="text-dark hover:text-peach transition-colors p-2 hidden sm:block">
-              <Search className="h-5 w-5" />
-            </button>
             <button 
               className="text-dark hover:text-peach transition-colors p-2 relative"
               onClick={() => setIsOpen(true)}

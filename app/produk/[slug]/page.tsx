@@ -3,6 +3,7 @@ import { notFound } from 'next/navigation';
 import { ProductImageGallery } from '@/components/product/ProductImageGallery';
 import { ProductDetail } from '@/components/product/ProductDetail';
 import { ProductGrid } from '@/components/home/ProductGrid';
+import { CekAreaXl } from '@/components/product/CekAreaXl';
 import { Metadata } from 'next';
 
 // Generate static params for SSG
@@ -50,6 +51,7 @@ export default async function ProductPage({ params }: { params: Promise<{ slug: 
 
           {/* Product Info */}
           <div className="mt-10 px-4 sm:px-0 lg:mt-0">
+            {product.slug === 'paket-data-xl-axis-murah' && <CekAreaXl />}
             <ProductDetail product={product} />
           </div>
         </div>
